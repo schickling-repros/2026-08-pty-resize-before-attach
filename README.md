@@ -35,4 +35,4 @@ assertion fails.
 
 ## Related issue
 
-To be filed after the reproduction is independently verified.
+https://github.com/compoundingtech/pty/issues/153
